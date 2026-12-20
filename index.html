@@ -1,0 +1,713 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Free Font — সম্পূর্ণ ফ্রি বাংলা ও ইংরেজি ফন্ট ডাউনলোড করুন। নিজের লেখা লিখে লাইভ প্রিভিউ দেখুন, তারপর পছন্দের ফন্ট ফ্রি ডাউনলোড করুন।">
+<link rel="icon" href="data:,">
+<title>Free Font — ফ্রি বাংলা ও ইংরেজি ফন্ট ডাউনলোড</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;600;700&family=Noto+Serif+Bengali:wght@400;600;700&family=Baloo+Da+2:wght@400;600;700;800&family=Tiro+Bangla&family=Galada&family=Mina:wght@400;700&family=Anek+Bangla:wght@400;600;700&family=Poppins:wght@400;600;700&family=Montserrat:wght@400;600;700;800&family=Playfair+Display:wght@400;600;700&family=Dancing+Script:wght@400;600;700&family=Bebas+Neue&family=Caveat:wght@400;600;700&family=Lora:wght@400;600;700&family=Pacifico&display=swap" rel="stylesheet">
+<style>
+  :root{
+    color-scheme: light dark;
+    --bg:#ffffff; --surface:#ffffff; --surface-2:#f6f3ff;
+    --ink:#1d1730; --muted:#5d5672; --line:#e4def2;
+    --purple:#6d28d9; --purple-2:#7c3aed; --blue:#1d4ed8;
+    --hero-a:#efeaff; --hero-b:#fbf7ea; --nav:#ffffff;
+    --preview-bg:#f8f6ff; --shadow:0 18px 45px rgba(80,45,160,.14);
+    --ok:#12805c;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#100c1e; --surface:#1a1530; --surface-2:#221a3f;
+      --ink:#f2eefc; --muted:#b9b1d4; --line:#342a57;
+      --purple:#a78bfa; --purple-2:#8b5cf6; --blue:#7aa2ff;
+      --hero-a:#241747; --hero-b:#2b1d12; --nav:#1a1530;
+      --preview-bg:#171130; --shadow:0 18px 45px rgba(0,0,0,.4);
+      --ok:#4ade9e;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  button,input{font:inherit}
+  button{cursor:pointer}
+  .wrap{max-width:1280px;margin:0 auto;padding:0 20px}
+
+  /* ---------- hero shell (reference: lavender rounded panel) ---------- */
+  .hero-shell{
+    margin:14px auto 0; max-width:1320px;
+    background:linear-gradient(135deg,var(--hero-a) 55%,var(--hero-b));
+    border-radius:28px; padding:18px 22px 26px;
+  }
+  nav{
+    background:var(--nav); border-radius:18px; box-shadow:var(--shadow);
+    display:flex; align-items:center; gap:18px; padding:12px 18px; flex-wrap:wrap;
+  }
+  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:1.65rem;letter-spacing:-.02em}
+  .logo .mark{
+    width:40px;height:40px;border-radius:11px;display:grid;place-items:center;color:#fff;
+    background:linear-gradient(135deg,#7c3aed,#4c1d95);font-family:"Playfair Display",serif;font-size:1.45rem;line-height:1;
+  }
+  .logo small{display:block;font-size:.62rem;font-weight:600;letter-spacing:.22em;color:var(--purple);text-transform:uppercase}
+  .nav-links{display:flex;gap:6px;margin:0 auto;flex-wrap:wrap}
+  .nav-links a{
+    text-decoration:none;font-weight:600;padding:9px 16px;border-radius:999px;min-height:40px;
+    display:inline-flex;align-items:center;
+  }
+  .nav-links a.active{background:var(--surface-2);color:var(--purple)}
+  .nav-links a:hover{color:var(--purple)}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    min-height:44px;padding:10px 22px;border-radius:999px;border:0;
+    font-weight:700;text-decoration:none;font-size:1rem;
+  }
+  .btn-purple{background:linear-gradient(135deg,#7c3aed,#5b21b6);color:#fff;box-shadow:0 10px 24px rgba(109,40,217,.35)}
+  .btn-purple:hover{filter:brightness(1.08)}
+  .btn-outline{background:transparent;border:2px solid var(--ok);color:var(--ink)}
+  .btn-outline:hover{border-color:var(--purple);color:var(--purple)}
+
+  .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center;padding:38px 8px 8px}
+  .badge{
+    display:inline-flex;align-items:center;gap:8px;border:1.5px solid #d9a514;color:var(--ink);
+    background:rgba(255,214,64,.14);border-radius:999px;padding:6px 16px;font-weight:600;font-size:.95rem;
+  }
+  h1{font-size:clamp(2.3rem,5.2vw,3.9rem);line-height:1.18;margin:18px 0 14px;font-weight:700;letter-spacing:-.01em}
+  h1 .accent{color:var(--purple)}
+  .lede{color:var(--muted);font-size:1.13rem;line-height:1.75;margin:0 0 26px;max-width:34em}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+  .stats{
+    margin-top:30px;background:var(--surface);border-radius:16px;box-shadow:var(--shadow);
+    display:grid;grid-template-columns:1fr 1fr 1fr;padding:16px 8px;text-align:center;
+  }
+  .stats div+div{border-left:1px solid var(--line)}
+  .stats b{display:block;color:var(--purple);font-size:1.35rem;line-height:1.25}
+  .stats span{color:var(--muted);font-size:.92rem}
+
+  .hero-panel{position:relative;background:var(--surface);border-radius:22px;box-shadow:var(--shadow);padding:26px 20px 20px}
+  .float-tag{
+    position:absolute;top:-16px;left:18px;background:var(--surface);border:1px solid var(--line);
+    border-radius:12px;padding:7px 14px;box-shadow:var(--shadow);font-size:.9rem;line-height:1.35;z-index:2;
+  }
+  .float-tag b{color:var(--ok)}
+  .float-tag span{display:block;color:var(--muted);font-size:.82rem}
+  .mini-row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .mini{background:var(--surface-2);border:1px solid var(--line);border-radius:16px;padding:16px 10px 12px;text-align:center;overflow:hidden}
+  .mini .glyph{font-size:2.6rem;line-height:1.35;min-height:56px;display:grid;place-items:center;color:var(--ink)}
+  .mini .name{font-weight:700;font-size:.95rem;margin-top:6px}
+  .mini .free{color:var(--purple);font-weight:700}
+  .ready{margin-top:16px;background:var(--surface-2);border-radius:14px;padding:14px 16px}
+  .ready p{margin:0 0 10px;font-weight:700;color:var(--purple)}
+  .bar{height:9px;border-radius:99px;background:var(--line);overflow:hidden}
+  .bar i{display:block;height:100%;width:82%;border-radius:99px;background:linear-gradient(90deg,#7c3aed,#f59e0b)}
+
+  .features{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:22px 8px 4px}
+  .feature{background:var(--surface);border-radius:16px;padding:16px;display:flex;gap:13px;align-items:flex-start;box-shadow:0 8px 24px rgba(80,45,160,.08)}
+  .feature .ic{flex:0 0 44px;width:44px;height:44px;border-radius:12px;background:var(--surface-2);display:grid;place-items:center;color:var(--purple)}
+  .feature b{display:block;line-height:1.4}
+  .feature span{color:var(--muted);font-size:.92rem;line-height:1.5}
+
+  /* ---------- sections ---------- */
+  section{padding:52px 0 6px}
+  .sec-head{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+  .sec-head h2{margin:0;font-size:clamp(1.6rem,3.4vw,2.2rem);color:var(--blue);letter-spacing:.01em}
+  .sec-head p{margin:6px 0 0;color:var(--muted);font-size:1.02rem}
+  .count-pill{background:var(--blue);color:#fff;font-weight:700;border-radius:10px;padding:8px 16px;min-height:40px;display:inline-flex;align-items:center}
+  @media (prefers-color-scheme: dark){ .count-pill{background:#2b3f8f} }
+
+  /* playground */
+  .playground{background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:22px}
+  .playground label{font-weight:700;display:block;margin-bottom:8px}
+  .preview-input{
+    width:100%;min-height:54px;border:2px solid var(--line);border-radius:14px;background:var(--surface-2);
+    color:var(--ink);padding:12px 16px;font-size:1.15rem;outline:none;
+  }
+  .preview-input:focus{border-color:var(--purple-2)}
+  .controls{display:grid;grid-template-columns:1fr auto auto;gap:22px;align-items:end;margin-top:18px}
+  .controls label{font-size:.95rem;color:var(--muted)}
+  input[type=range]{width:100%;accent-color:var(--purple-2);min-height:36px}
+  .seg{display:flex;background:var(--surface-2);border:1px solid var(--line);border-radius:999px;padding:4px;gap:2px}
+  .seg button{border:0;background:transparent;color:var(--muted);font-weight:700;border-radius:999px;padding:8px 16px;min-height:38px}
+  .seg button[aria-pressed=true]{background:var(--purple-2);color:#fff}
+  .hint{color:var(--muted);font-size:.93rem;margin:14px 0 0}
+
+  .toolbar{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:26px 0 18px}
+  .tabs{display:flex;gap:8px;flex-wrap:wrap}
+  .tabs button{
+    border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font-weight:700;
+    border-radius:999px;padding:9px 18px;min-height:42px;
+  }
+  .tabs button[aria-pressed=true]{background:linear-gradient(135deg,#7c3aed,#5b21b6);border-color:transparent;color:#fff}
+  .search{flex:1 1 220px;max-width:360px;margin-left:auto;position:relative}
+  .search input{
+    width:100%;min-height:44px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);
+    color:var(--ink);padding:10px 18px 10px 42px;outline:none;
+  }
+  .search input:focus{border-color:var(--purple-2)}
+  .search svg{position:absolute;left:15px;top:50%;transform:translateY(-50%);color:var(--muted)}
+
+  /* font cards */
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .card{
+    background:var(--surface);border:1.5px solid var(--line);border-radius:16px;padding:14px;
+    display:flex;flex-direction:column;gap:10px;transition:border-color .15s, box-shadow .15s;
+  }
+  .card:hover{border-color:var(--purple-2);box-shadow:var(--shadow)}
+  .card-top{display:flex;align-items:flex-start;gap:8px}
+  .card-top h3{margin:0;font-size:1.12rem;line-height:1.35}
+  .lang-badge{flex:0 0 auto;font-size:.78rem;font-weight:700;color:var(--purple);background:var(--surface-2);border-radius:999px;padding:3px 10px;margin-top:2px}
+  .fav{margin-left:auto;flex:0 0 auto;width:38px;height:38px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--muted);font-size:1.05rem;line-height:1}
+  .fav[aria-pressed=true]{color:#d97706;border-color:#d97706}
+  .desc{margin:0;color:var(--muted);font-size:.94rem;line-height:1.55;min-height:2.9em}
+  .preview-box{
+    background:var(--preview-bg);border:1px solid var(--line);border-radius:12px;
+    min-height:128px;padding:16px 14px;display:flex;flex-direction:column;justify-content:center;gap:8px;overflow:hidden;
+  }
+  .preview-box.dark{background:#16102a;border-color:#2c2154;color:#f5f1ff}
+  .preview-text{line-height:1.45;overflow-wrap:anywhere;word-break:break-word}
+  .alphabet{font-size:.95rem;opacity:.62;line-height:1.5;overflow-wrap:anywhere}
+  .meta{display:flex;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted)}
+  .meta span{border:1px solid var(--line);border-radius:999px;padding:2px 10px}
+  .meta .free-tag{color:#e11d48;border-color:currentColor;font-weight:700}
+  .card-btns{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:auto}
+  .card-btns button,.card-btns a{
+    min-height:44px;border-radius:9px;border:0;font-weight:700;font-size:.98rem;
+    display:inline-flex;align-items:center;justify-content:center;gap:7px;text-decoration:none;padding:8px 6px;
+  }
+  .btn-copy{background:#14202e;color:#fff}
+  .btn-copy:hover{background:#1e3045}
+  .btn-dl{background:#1d4ed8;color:#fff}
+  .btn-dl:hover{background:#1e40af}
+  .specimen{align-self:center;color:var(--muted);font-size:.9rem;text-decoration:none;padding:6px 10px;min-height:36px;display:inline-flex;align-items:center}
+  .specimen:hover{color:var(--purple);text-decoration:underline}
+  .empty{grid-column:1/-1;text-align:center;color:var(--muted);border:1.5px dashed var(--line);border-radius:16px;padding:44px 20px;font-size:1.05rem}
+
+  /* steps + faq */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .step{background:var(--surface-2);border:1px solid var(--line);border-radius:18px;padding:22px}
+  .step .num{
+    width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;font-size:1.2rem;
+    background:linear-gradient(135deg,#7c3aed,#5b21b6);margin-bottom:12px;
+  }
+  .step h3{margin:0 0 8px;font-size:1.15rem}
+  .step p{margin:0;color:var(--muted);line-height:1.7}
+  details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:4px 20px;margin-bottom:12px}
+  summary{font-weight:700;cursor:pointer;padding:14px 0;min-height:44px}
+  details p{margin:0 0 16px;color:var(--muted);line-height:1.75}
+
+  /* marquee + footer */
+  .marquee{margin-top:56px;background:linear-gradient(90deg,#6d28d9,#7c3aed);color:#fff;overflow:hidden;padding:13px 0}
+  .marquee-track{display:flex;gap:34px;width:max-content;animation:slide 36s linear infinite;font-weight:700;white-space:nowrap}
+  .marquee-track span{opacity:.95}
+  @keyframes slide{to{transform:translateX(-50%)}}
+  @media (prefers-reduced-motion: reduce){
+    .marquee-track{animation:none}
+    html{scroll-behavior:auto}
+  }
+  footer{background:linear-gradient(135deg,#5b21b6,#7c3aed 60%,#8b5cf6);color:#fff;padding:44px 0 30px}
+  .foot-card{
+    border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.08);
+    border-radius:20px;padding:32px;display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:30px;
+  }
+  .foot-card h3{margin:0 0 14px;font-size:1.1rem}
+  .foot-card p{color:rgba(255,255,255,.85);line-height:1.75;margin:10px 0 0}
+  .foot-links{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+  .foot-links a,.foot-links button{
+    color:rgba(255,255,255,.9);text-decoration:none;background:none;border:0;text-align:left;
+    padding:7px 0;min-height:36px;font-size:1rem;display:inline-flex;align-items:center;
+  }
+  .foot-links a:hover,.foot-links button:hover{text-decoration:underline}
+  .foot-logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.6rem}
+  .foot-logo .mark{width:38px;height:38px;border-radius:10px;background:#fff;color:#5b21b6;display:grid;place-items:center;font-family:"Playfair Display",serif}
+  .free-box{background:#fff;color:#3b1470;border-radius:14px;padding:16px;text-align:center;font-weight:700}
+  .free-box span{display:block;color:#6b5b8f;font-weight:600;font-size:.92rem;margin-top:4px;line-height:1.55}
+  .foot-cta{
+    margin-top:14px;background:#fff;color:#241243;border-radius:14px;padding:14px 16px;
+    display:flex;align-items:center;gap:13px;text-decoration:none;font-weight:700;
+  }
+  .foot-cta .dl-ic{flex:0 0 42px;width:42px;height:42px;border-radius:11px;background:linear-gradient(135deg,#7c3aed,#db2777);color:#fff;display:grid;place-items:center}
+  .foot-cta small{display:block;color:#6b5b8f;font-weight:600}
+  .copyright{border-top:1px solid rgba(255,255,255,.3);margin-top:28px;padding-top:18px;color:rgba(255,255,255,.85);font-size:.95rem}
+
+  .toast{
+    position:fixed;left:50%;bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    transform:translate(-50%,80px);background:#14202e;color:#fff;border-radius:999px;
+    padding:12px 24px;font-weight:700;box-shadow:var(--shadow);opacity:0;transition:.25s;z-index:50;max-width:92vw;text-align:center;
+  }
+  .toast.show{transform:translate(-50%,0);opacity:1}
+
+  @media (max-width:1020px){
+    .grid{grid-template-columns:repeat(2,1fr)}
+    .features{grid-template-columns:repeat(2,1fr)}
+    .foot-card{grid-template-columns:1fr 1fr}
+    .hero{grid-template-columns:1fr}
+  }
+  @media (max-width:640px){
+    .wrap{padding:0 14px}
+    .hero-shell{margin:8px 8px 0;padding:12px 12px 20px;border-radius:22px}
+    nav{gap:10px;padding:12px}
+    .nav-links{order:3;width:100%;margin:0;justify-content:space-between}
+    .nav-links a{padding:8px 10px;font-size:.96rem}
+    nav .btn{margin-left:auto;padding:9px 16px}
+    .hero{padding:28px 2px 4px;gap:26px}
+    .mini .glyph{font-size:1.9rem;min-height:44px}
+    .mini .name{font-size:.84rem}
+    .features{grid-template-columns:1fr;padding:18px 2px 2px}
+    .grid{grid-template-columns:1fr}
+    .controls{grid-template-columns:1fr;gap:14px}
+    .steps{grid-template-columns:1fr}
+    .foot-card{grid-template-columns:1fr;padding:24px 20px}
+    .search{max-width:none;margin-left:0;flex-basis:100%}
+    .desc{min-height:0}
+  }
+</style>
+</head>
+<body>
+
+<div class="hero-shell">
+  <nav aria-label="প্রধান মেনু">
+    <a class="logo" href="#top" aria-label="Free Font হোম">
+      <span class="mark">F</span>
+      <span>Free Font<small>বাংলা • English</small></span>
+    </a>
+    <div class="nav-links">
+      <a href="#top" class="active">হোম</a>
+      <a href="#fonts" data-nav-filter="bn">বাংলা ফন্ট</a>
+      <a href="#fonts" data-nav-filter="en">English ফন্ট</a>
+      <a href="#preview">কেমন দেখাবে?</a>
+    </div>
+    <a class="btn btn-purple" href="#fonts">ফ্রি ডাউনলোড</a>
+  </nav>
+
+  <div class="hero" id="top">
+    <div>
+      <span class="badge">✦ সব ফন্ট সম্পূর্ণ ফ্রি ✦</span>
+      <h1>বাংলা ও ইংরেজি ফন্ট,<br><span class="accent">একদম ফ্রি</span></h1>
+      <p class="lede">পছন্দের ফন্টে নিজের লেখা লিখে আগে দেখে নিন কেমন দেখাবে — তারপর এক ক্লিকে ডাউনলোড করুন। কোনো দাম নেই, কোনো সাইন-আপও লাগবে না।</p>
+      <div class="hero-cta">
+        <a class="btn btn-purple" href="#fonts">চলুন ফন্ট দেখি →</a>
+        <a class="btn btn-outline" href="#preview">✎ লিখে পরীক্ষা করুন</a>
+      </div>
+      <div class="stats" aria-label="সংক্ষেপে">
+        <div><b>১৬টি</b><span>ফন্ট</span></div>
+        <div><b>বাংলা + English</b><span>দুই ভাষাই</span></div>
+        <div><b>১০০% ফ্রি</b><span>ডাউনলোড</span></div>
+      </div>
+    </div>
+
+    <div class="hero-panel" aria-label="ফন্টের নমুনা">
+      <div class="float-tag"><b>✓ ফ্রি ডাউনলোড</b><span>Google Fonts থেকে</span></div>
+      <div class="mini-row">
+        <div class="mini">
+          <div class="glyph" style="font-family:'Galada',cursive">অ আ ক</div>
+          <div class="name">Galada</div><div class="free">ফ্রি</div>
+        </div>
+        <div class="mini">
+          <div class="glyph" style="font-family:'Dancing Script',cursive">Aa Bb</div>
+          <div class="name">Dancing Script</div><div class="free">ফ্রি</div>
+        </div>
+        <div class="mini">
+          <div class="glyph" style="font-family:'Baloo Da 2',sans-serif;font-weight:700">বাংলা</div>
+          <div class="name">Baloo Da 2</div><div class="free">ফ্রি</div>
+        </div>
+      </div>
+      <div class="ready">
+        <p>↓ ডাউনলোডের জন্য প্রস্তুত</p>
+        <div class="bar" aria-hidden="true"><i></i></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="features">
+    <div class="feature">
+      <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg></span>
+      <div><b>লাইভ প্রিভিউ</b><span>নিজের লেখা লিখে সঙ্গে সঙ্গে দেখুন</span></div>
+    </div>
+    <div class="feature">
+      <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 20h16"/></svg></span>
+      <div><b>সম্পূর্ণ ফ্রি ডাউনলোড</b><span>Google Fonts-এর অফিসিয়াল পেজ থেকে</span></div>
+    </div>
+    <div class="feature">
+      <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg></span>
+      <div><b>বাংলা ও ইংরেজি</b><span>দুই ভাষার ফন্ট এক জায়গায়</span></div>
+    </div>
+    <div class="feature">
+      <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/><path d="m9 12 2 2 4-4.5"/></svg></span>
+      <div><b>সাইন-আপ লাগবে না</b><span>খোলা লাইসেন্সের ফন্ট, নিশ্চিন্তে ব্যবহার করুন</span></div>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section id="preview" aria-labelledby="preview-title">
+    <div class="sec-head">
+      <div>
+        <h2 id="preview-title">লিখে দেখুন, ফন্টটা কেমন</h2>
+        <p>নিচে নিজের লেখা লিখলেই সব ফন্টের কার্ডে সেই লেখাটাই দেখা যাবে।</p>
+      </div>
+    </div>
+    <div class="playground">
+      <label for="previewText">আপনার লেখা</label>
+      <input class="preview-input" id="previewText" type="text" maxlength="90"
+             placeholder="এখানে লিখুন… যেমন: আমার নাম সুজন / Hello Bangladesh" autocomplete="off">
+      <div class="controls">
+        <div>
+          <label for="sizeRange">লেখার আকার: <span id="sizeVal">৩৪px</span></label>
+          <input type="range" id="sizeRange" min="20" max="64" value="34" step="1">
+        </div>
+        <div>
+          <label>মোটা-চিকন</label>
+          <div class="seg" role="group" aria-label="ফন্টের ওজন">
+            <button type="button" data-weight="400" aria-pressed="true">সাধারণ</button>
+            <button type="button" data-weight="600" aria-pressed="false">মাঝারি</button>
+            <button type="button" data-weight="700" aria-pressed="false">বোল্ড</button>
+          </div>
+        </div>
+        <div>
+          <label>প্রিভিউর পটভূমি</label>
+          <div class="seg" role="group" aria-label="প্রিভিউর পটভূমি">
+            <button type="button" data-bg="light" aria-pressed="true">সাদা</button>
+            <button type="button" data-bg="dark" aria-pressed="false">কালো</button>
+          </div>
+        </div>
+      </div>
+      <p class="hint">বাংলা লেখা বাংলা ফন্টে আর ইংরেজি লেখা English ফন্টে সবচেয়ে সুন্দর দেখাবে। লেখা মুছে ফেললে আবার নমুনা লেখা ফিরে আসবে।</p>
+    </div>
+  </section>
+
+  <section id="fonts" aria-labelledby="fonts-title">
+    <div class="sec-head">
+      <div>
+        <h2 id="fonts-title">সব ফন্ট</h2>
+        <p>পছন্দ হলে “ডাউনলোড” বাটনে ক্লিক করুন — Google Fonts থেকে ফ্রি ডাউনলোড হবে।</p>
+      </div>
+      <span class="count-pill" id="countPill">১৬টি ফন্ট</span>
+    </div>
+
+    <div class="toolbar">
+      <div class="tabs" role="group" aria-label="ফন্টের ধরন বাছাই">
+        <button type="button" data-filter="all" aria-pressed="true">সব ফন্ট</button>
+        <button type="button" data-filter="bn" aria-pressed="false">বাংলা</button>
+        <button type="button" data-filter="en" aria-pressed="false">English</button>
+        <button type="button" data-filter="display" aria-pressed="false">ডিসপ্লে / পোস্টার</button>
+        <button type="button" data-filter="script" aria-pressed="false">হাতে-লেখা</button>
+      </div>
+      <div class="search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+        <input id="searchInput" type="search" placeholder="ফন্টের নাম খুঁজুন…" aria-label="ফন্টের নাম খুঁজুন">
+      </div>
+    </div>
+
+    <div class="grid" id="fontGrid"></div>
+    <noscript><p class="empty">ফন্টের তালিকা দেখতে ব্রাউজারে JavaScript চালু করুন।</p></noscript>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="sec-head">
+      <div>
+        <h2 id="how-title">কীভাবে ডাউনলোড করবেন</h2>
+        <p>মাত্র তিনটি সহজ ধাপ।</p>
+      </div>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="num">১</div>
+        <h3>ফন্ট পছন্দ করুন</h3>
+        <p>উপরে নিজের লেখা লিখে দেখুন কোন ফন্টে সবচেয়ে সুন্দর লাগছে। বাংলা ও English — দুই ধরনের ফন্টই আছে।</p>
+      </div>
+      <div class="step">
+        <div class="num">২</div>
+        <h3>ডাউনলোড বাটনে ক্লিক করুন</h3>
+        <p>কার্ডের নীল “ডাউনলোড” বাটনে ক্লিক করলেই Google Fonts-এর অফিসিয়াল পেজ থেকে ফন্টের ফাইল (ZIP) ডাউনলোড শুরু হবে।</p>
+      </div>
+      <div class="step">
+        <div class="num">৩</div>
+        <h3>ইনস্টল করে ব্যবহার করুন</h3>
+        <p>ZIP খুলে .ttf ফাইলে ডাবল-ক্লিক করে Install করুন (Windows)। তারপর Word, Photoshop, Canva-সহ যেকোনো অ্যাপে ফন্টটি পেয়ে যাবেন।</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="sec-head">
+      <div><h2 id="faq-title">সাধারণ জিজ্ঞাসা</h2></div>
+    </div>
+    <details>
+      <summary>এই ফন্টগুলো কি সত্যিই ফ্রি?</summary>
+      <p>হ্যাঁ। এখানকার সব ফন্ট Google Fonts-এর খোলা লাইসেন্সের (open license) ফন্ট। ডাউনলোড করতে কোনো টাকা বা সাইন-আপ লাগে না।</p>
+    </details>
+    <details>
+      <summary>ব্যবসায়িক কাজে (পোস্টার, লোগো, ভিডিও) ব্যবহার করা যাবে?</summary>
+      <p>Google Fonts-এর বেশিরভাগ ফন্ট ব্যক্তিগত ও ব্যবসায়িক — দুই কাজেই ব্যবহার করা যায়। তবু বড় কোনো কাজের আগে ফন্টের Google Fonts পেজে লাইসেন্সটা একবার দেখে নেওয়া ভালো।</p>
+    </details>
+    <details>
+      <summary>মোবাইলে ফন্ট কীভাবে ব্যবহার করব?</summary>
+      <p>Android-এ অনেক এডিটিং অ্যাপ (যেমন CapCut, Canva, Picsart) নিজের ভেতরেই ফন্ট যোগ করতে দেয় — ডাউনলোড করা .ttf ফাইলটি অ্যাপের “Add font / Import font” অপশন থেকে বেছে নিলেই হবে।</p>
+    </details>
+    <details>
+      <summary>ওয়েবসাইটে এই ফন্ট ব্যবহার করতে চাই, কীভাবে?</summary>
+      <p>কার্ডের “CSS কপি” বাটনে ক্লিক করলে ফন্টটির CSS কোড কপি হয়ে যাবে। সেটা আপনার ওয়েবসাইটের CSS-এ বসালেই ফন্টটি চালু হয়ে যাবে।</p>
+    </details>
+  </section>
+</main>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marqueeTrack"></div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-card">
+      <div>
+        <div class="foot-logo"><span class="mark">F</span> Free Font</div>
+        <p>বাংলাদেশের সবার জন্য ফ্রি বাংলা ও ইংরেজি ফন্টের সহজ ঠিকানা — লিখে দেখুন, পছন্দ করুন, ডাউনলোড করুন।</p>
+      </div>
+      <div>
+        <h3>ক্যাটাগরি</h3>
+        <ul class="foot-links">
+          <li><button type="button" data-nav-filter="bn">বাংলা ফন্ট</button></li>
+          <li><button type="button" data-nav-filter="en">English ফন্ট</button></li>
+          <li><button type="button" data-nav-filter="display">ডিসপ্লে / পোস্টার</button></li>
+          <li><button type="button" data-nav-filter="script">হাতে-লেখা ফন্ট</button></li>
+        </ul>
+      </div>
+      <div>
+        <h3>সাহায্য</h3>
+        <ul class="foot-links">
+          <li><a href="#preview">লিখে পরীক্ষা করুন</a></li>
+          <li><a href="#how">কীভাবে ডাউনলোড করবেন</a></li>
+          <li><a href="#faq">সাধারণ জিজ্ঞাসা (FAQ)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>দাম</h3>
+        <div class="free-box">সম্পূর্ণ ফ্রি
+          <span>কোনো পেমেন্ট লাগবে না —<br>বিকাশ, নগদ, কার্ড কিছুই না</span>
+        </div>
+        <a class="foot-cta" href="#fonts">
+          <span class="dl-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 20h16"/></svg></span>
+          <span>সব ফন্ট দেখুন<small>পছন্দের ফন্ট ডাউনলোড করুন</small></span>
+        </a>
+      </div>
+    </div>
+    <div class="copyright">© ২০২৬ Free Font · সব ফন্ট Google Fonts থেকে ফ্রি ডাউনলোডযোগ্য</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+var FONTS = [
+  {name:"Hind Siliguri", lang:"bn", style:"sans", type:"স্যান্স-সেরিফ", weights:"৩০০–৭০০",
+   desc:"পরিষ্কার ও আধুনিক বাংলা ফন্ট। ওয়েবসাইট, অ্যাপ আর লম্বা লেখার জন্য দারুণ।",
+   sample:"আমার সোনার বাংলা", alpha:"অ আ ই ঈ উ ঊ ক খ গ ঘ ঙ চ ছ জ ঝ"},
+  {name:"Noto Sans Bengali", lang:"bn", style:"sans", type:"স্যান্স-সেরিফ", weights:"১০০–৯০০",
+   desc:"Google-এর অফিসিয়াল বাংলা ফন্ট। সব জায়গায় নির্ভরযোগ্যভাবে চলে।",
+   sample:"বাংলা আমার ভাষা", alpha:"অ আ ই ঈ উ ঊ ক খ গ ঘ ঙ চ ছ জ ঝ"},
+  {name:"Noto Serif Bengali", lang:"bn", style:"serif", type:"সেরিফ", weights:"১০০–৯০০",
+   desc:"বই ও পত্রিকার মতো মার্জিত ছাপার ধাঁচ। গল্প-কবিতার জন্য সুন্দর।",
+   sample:"কবিতার পাতা থেকে", alpha:"অ আ ই ঈ উ ঊ ক খ গ ঘ ঙ চ ছ জ ঝ"},
+  {name:"Baloo Da 2", lang:"bn", style:"display", type:"ডিসপ্লে", weights:"৪০০–৮০০",
+   desc:"গোলগাল, মোটা ও প্রাণবন্ত। পোস্টার, থাম্বনেইল আর শিরোনামে চোখে পড়ে।",
+   sample:"মজার বাংলা পোস্টার", alpha:"অ আ ই ঈ উ ঊ ক খ গ ঘ ঙ চ ছ জ ঝ"},
+  {name:"Galada", lang:"bn", style:"script", type:"হাতে-লেখা ধাঁচ", weights:"৪০০",
+   desc:"হাতে লেখা ক্যালিগ্রাফির মতো বাঁকানো বাংলা অক্ষর। ক্যাপশন ও কার্ডের জন্য।",
+   sample:"কিছু কথা মনে রয়ে যায়", alpha:"অ আ ই ঈ উ ঊ ক খ গ ঘ ঙ চ ছ জ ঝ"},
+  {name:"Tiro Bangla", lang:"bn", style:"serif", type:"সেরিফ", weights:"৪০০",
+   desc:"পুরনো ছাপাখানার বইয়ের মতো ক্লাসিক বাংলা হরফ। সাহিত্যের লেখায় মানায়।",
+   sample:"পুরনো দিনের গল্প", alpha:"অ আ ই ঈ উ ঊ ক খ গ ঘ ঙ চ ছ জ ঝ"},
+  {name:"Anek Bangla", lang:"bn", style:"sans", type:"স্যান্স-সেরিফ", weights:"১০০–৮০০",
+   desc:"আধুনিক ও স্মার্ট বাংলা ফন্ট, অনেকগুলো ওজন আছে। ব্র্যান্ডিংয়ে ভালো।",
+   sample:"নতুন দিনের বাংলা", alpha:"অ আ ই ঈ উ ঊ ক খ গ ঘ ঙ চ ছ জ ঝ"},
+  {name:"Mina", lang:"bn", style:"sans", type:"স্যান্স-সেরিফ", weights:"৪০০, ৭০০",
+   desc:"সহজ-সরল ও স্পষ্ট বাংলা অক্ষর। নোট, হ্যান্ডআউট আর স্কুলের কাজে উপযোগী।",
+   sample:"সহজ বাংলায় শিখুন", alpha:"অ আ ই ঈ উ ঊ ক খ গ ঘ ঙ চ ছ জ ঝ"},
+
+  {name:"Poppins", lang:"en", style:"sans", type:"Sans-serif", weights:"100–900",
+   desc:"গোলগাল জ্যামিতিক ইংরেজি ফন্ট। লোগো, পোস্টার আর সোশ্যাল মিডিয়ায় জনপ্রিয়।",
+   sample:"Hello Bangladesh", alpha:"Aa Bb Cc Dd Ee Ff Gg Hh 1234567890"},
+  {name:"Montserrat", lang:"en", style:"sans", type:"Sans-serif", weights:"100–900",
+   desc:"শক্তিশালী ও প্রিমিয়াম ধাঁচের ফন্ট। শিরোনাম আর ব্যানারে দারুণ লাগে।",
+   sample:"Design Your Dream", alpha:"Aa Bb Cc Dd Ee Ff Gg Hh 1234567890"},
+  {name:"Playfair Display", lang:"en", style:"serif", type:"Serif", weights:"400–900",
+   desc:"রাজকীয় ও মার্জিত সেরিফ ফন্ট। বিয়ের কার্ড ও ম্যাগাজিনের শিরোনামে মানায়।",
+   sample:"Elegant & Classic", alpha:"Aa Bb Cc Dd Ee Ff Gg Hh 1234567890"},
+  {name:"Dancing Script", lang:"en", style:"script", type:"Handwriting", weights:"400–700",
+   desc:"নাচের মতো বাঁকানো হাতে-লেখা ফন্ট। শুভেচ্ছা কার্ড ও ক্যাপশনের জন্য।",
+   sample:"With Love, Always", alpha:"Aa Bb Cc Dd Ee Ff Gg Hh 1234567890"},
+  {name:"Bebas Neue", lang:"en", style:"display", type:"Display", weights:"400",
+   desc:"লম্বা ও মোটা বড় হাতের অক্ষর। ইউটিউব থাম্বনেইল আর পোস্টারের রাজা।",
+   sample:"BIG BOLD TITLE", alpha:"ABCDEFGHIJKLMNOPQRSTUVWXYZ 1234567890"},
+  {name:"Caveat", lang:"en", style:"script", type:"Handwriting", weights:"400–700",
+   desc:"খাতায় কলমে লেখার মতো স্বাভাবিক হাতের লেখা। নোট ও ডায়েরির ধাঁচে।",
+   sample:"Dear diary, today...", alpha:"Aa Bb Cc Dd Ee Ff Gg Hh 1234567890"},
+  {name:"Lora", lang:"en", style:"serif", type:"Serif", weights:"400–700",
+   desc:"নরম ও পড়তে আরামদায়ক সেরিফ ফন্ট। ব্লগ ও লম্বা লেখার জন্য ভালো।",
+   sample:"Stories Worth Reading", alpha:"Aa Bb Cc Dd Ee Ff Gg Hh 1234567890"},
+  {name:"Pacifico", lang:"en", style:"script", type:"Script / Display", weights:"400",
+   desc:"রেট্রো সাইনবোর্ডের মতো মজার স্ক্রিপ্ট ফন্ট। লোগো ও স্টিকারে জমে ওঠে।",
+   sample:"Sweet Summer Days", alpha:"Aa Bb Cc Dd Ee Ff Gg Hh 1234567890"}
+];
+
+var state = {filter:"all", query:"", text:"", size:34, weight:400, dark:false, favs:{}};
+var grid = document.getElementById("fontGrid");
+var countPill = document.getElementById("countPill");
+var toast = document.getElementById("toast");
+var toastTimer = null;
+
+function bnNum(n){
+  var d = "০১২৩৪৫৬৭৮৯";
+  return String(n).replace(/[0-9]/g, function(c){ return d[+c]; });
+}
+function esc(s){
+  return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+}
+function showToast(msg){
+  toast.textContent = msg;
+  toast.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2600);
+}
+
+function visibleFonts(){
+  return FONTS.filter(function(f){
+    var okFilter = state.filter==="all" || f.lang===state.filter || f.style===state.filter;
+    var okQuery = !state.query || f.name.toLowerCase().indexOf(state.query) !== -1;
+    return okFilter && okQuery;
+  });
+}
+
+function render(){
+  var list = visibleFonts();
+  countPill.textContent = bnNum(list.length) + "টি ফন্ট";
+  if(!list.length){
+    grid.innerHTML = '<p class="empty">এই নামে কোনো ফন্ট পাওয়া যায়নি। অন্য নাম লিখে খুঁজে দেখুন।</p>';
+    return;
+  }
+  grid.innerHTML = list.map(function(f){
+    var preview = state.text ? state.text : f.sample;
+    var dl = "https://fonts.google.com/download?family=" + encodeURIComponent(f.name);
+    var spec = "https://fonts.google.com/specimen/" + encodeURIComponent(f.name).replace(/%20/g,"+");
+    var fav = !!state.favs[f.name];
+    return '<article class="card">'
+      + '<div class="card-top"><h3>' + esc(f.name) + '</h3>'
+      + '<span class="lang-badge">' + (f.lang==="bn" ? "বাংলা" : "English") + '</span>'
+      + '<button type="button" class="fav" data-fav="' + esc(f.name) + '" aria-pressed="' + fav + '" aria-label="' + esc(f.name) + ' পছন্দের তালিকায় রাখুন" title="পছন্দের ফন্ট">' + (fav ? "★" : "☆") + '</button></div>'
+      + '<p class="desc">' + esc(f.desc) + '</p>'
+      + '<div class="preview-box' + (state.dark ? " dark" : "") + '">'
+      +   '<div class="preview-text" style="font-family:\'' + esc(f.name) + '\',sans-serif;font-size:' + state.size + 'px;font-weight:' + state.weight + '">' + esc(preview) + '</div>'
+      +   '<div class="alphabet" style="font-family:\'' + esc(f.name) + '\',sans-serif">' + esc(f.alpha) + '</div>'
+      + '</div>'
+      + '<div class="meta"><span>' + esc(f.type) + '</span><span>ওজন: ' + esc(f.weights) + '</span><span class="free-tag">ফ্রি</span></div>'
+      + '<div class="card-btns">'
+      +   '<button type="button" class="btn-copy" data-copy="' + esc(f.name) + '">⧉ CSS কপি</button>'
+      +   '<a class="btn-dl" href="' + dl + '" target="_blank" rel="noopener">↓ ডাউনলোড</a>'
+      + '</div>'
+      + '<a class="specimen" href="' + spec + '" target="_blank" rel="noopener">Google Fonts-এ বিস্তারিত দেখুন ↗</a>'
+      + '</article>';
+  }).join("");
+}
+
+function setFilter(filter){
+  state.filter = filter;
+  var tabs = document.querySelectorAll("[data-filter]");
+  for(var i=0;i<tabs.length;i++){
+    tabs[i].setAttribute("aria-pressed", tabs[i].getAttribute("data-filter")===filter ? "true" : "false");
+  }
+  render();
+}
+
+document.querySelectorAll("[data-filter]").forEach(function(btn){
+  btn.addEventListener("click", function(){ setFilter(btn.getAttribute("data-filter")); });
+});
+document.querySelectorAll("[data-nav-filter]").forEach(function(el){
+  el.addEventListener("click", function(){
+    setFilter(el.getAttribute("data-nav-filter"));
+    document.getElementById("fonts").scrollIntoView({behavior:"smooth"});
+  });
+});
+
+document.getElementById("previewText").addEventListener("input", function(e){
+  state.text = e.target.value.trim();
+  render();
+});
+document.getElementById("sizeRange").addEventListener("input", function(e){
+  state.size = +e.target.value;
+  document.getElementById("sizeVal").textContent = bnNum(state.size) + "px";
+  render();
+});
+document.getElementById("searchInput").addEventListener("input", function(e){
+  state.query = e.target.value.trim().toLowerCase();
+  render();
+});
+document.querySelectorAll("[data-weight]").forEach(function(btn){
+  btn.addEventListener("click", function(){
+    state.weight = +btn.getAttribute("data-weight");
+    document.querySelectorAll("[data-weight]").forEach(function(b){
+      b.setAttribute("aria-pressed", b===btn ? "true" : "false");
+    });
+    render();
+  });
+});
+document.querySelectorAll("[data-bg]").forEach(function(btn){
+  btn.addEventListener("click", function(){
+    state.dark = btn.getAttribute("data-bg")==="dark";
+    document.querySelectorAll("[data-bg]").forEach(function(b){
+      b.setAttribute("aria-pressed", b===btn ? "true" : "false");
+    });
+    render();
+  });
+});
+
+grid.addEventListener("click", function(e){
+  var favBtn = e.target.closest("[data-fav]");
+  if(favBtn){
+    var name = favBtn.getAttribute("data-fav");
+    state.favs[name] = !state.favs[name];
+    showToast(state.favs[name] ? name + " পছন্দের তালিকায় যোগ হলো ★" : name + " পছন্দের তালিকা থেকে বাদ গেল");
+    render();
+    return;
+  }
+  var copyBtn = e.target.closest("[data-copy]");
+  if(copyBtn){
+    var fontName = copyBtn.getAttribute("data-copy");
+    var css = "@import url('https://fonts.googleapis.com/css2?family="
+      + fontName.replace(/ /g,"+") + "&display=swap');\n"
+      + "font-family: '" + fontName + "', sans-serif;";
+    function done(){ showToast(fontName + "-এর CSS কোড কপি হয়েছে ✓"); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(css).then(done, function(){ fallbackCopy(css); done(); });
+    } else { fallbackCopy(css); done(); }
+  }
+});
+function fallbackCopy(text){
+  var ta = document.createElement("textarea");
+  ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+  document.body.appendChild(ta); ta.select();
+  try{ document.execCommand("copy"); }catch(err){}
+  document.body.removeChild(ta);
+}
+
+/* footer marquee of font names */
+(function(){
+  var names = FONTS.map(function(f){ return f.name; });
+  var seq = names.concat(names).map(function(n){
+    return "<span>" + esc(n) + "</span><span aria-hidden=\"true\">✳</span>";
+  }).join("");
+  document.getElementById("marqueeTrack").innerHTML = seq;
+})();
+
+render();
+</script>
+</body>
+</html>
